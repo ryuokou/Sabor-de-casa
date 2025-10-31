@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante - Menú del Día</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="food-bg">
+        <img src="imagen\5617652-serving-of-french-fries.jpg" class="food-img img1" style="left:5vw;top:20vh;">
+        <img src="imagen/ensalada_de_tomate_y_cebolla_38245_orig.jpg" class="food-img img2">
+        <img src="imagen\patacones.jpg" class="food-img img3">
+        <img src="imagen\355152-filetes-pechuga-pollo-plancha.jpg" class="food-img img4">
+        <img src="imagen\IMG-20251024-WA0006.jpg" class="food-img img5">
+        <img src="imagen\141-CHURRASCO-1.jpg" class="food-img img6">
+        <img src="imagen\01.jpg" class="food-img img7">
+    </div>
+    <header>
+        <img src="imagen/Captura .png" alt="Logo Restaurante" class="logo-header">
+        <h1>Sabor de casa - Menú del Día</h1>
+    </header>
+    <main>
+        <div id="login-section">
+            <h2>Iniciar Sesión</h2>
+            <form id="login-form" onsubmit="return login(event)">
+                <input type="text" id="username" placeholder="Usuario" required>
+                <input type="password" id="password" placeholder="Contraseña" required>
+                <button type="submit">Entrar</button>
+            </form>
+            <p id="login-error" style="color:red; display:none;">Usuario o contraseña incorrectos</p>
+            <hr>
+            <h3>¿No tienes cuenta? Regístrate</h3>
+            <div class="bienvenida-registro">
+                ¡Bienvenido a <b>Sabor de la Casa</b>!<br>
+                Si te registras podrás hacer tus pedidos más fácil, guardar tus datos de entrega y recibir atención personalizada.<br>
+                <b>¡Gracias por elegirnos! Si tienes dudas, te ayudamos en cada paso.</b>
+            </div>
+            <form id="register-form" onsubmit="return register(event)">
+                <input type="text" id="reg-username" placeholder="Usuario" required minlength="4">
+                <input type="password" id="reg-password" placeholder="Contraseña" required minlength="6">
+                <input type="password" id="reg-password2" placeholder="Confirmar Contraseña" required minlength="6">
+                <input type="tel" id="reg-telefono" placeholder="Número de teléfono" required pattern="[0-9]{8,}" title="Ingresa un número válido (mínimo 8 dígitos)">
+                <button type="submit">Registrarse</button>
+            </form>
+            <p id="register-success" style="color:green; display:none;">¡Registro exitoso! Ahora puedes iniciar sesión.</p>
+            <p id="register-error" style="color:red; display:none;"></p>
+        </div>
+        <div id="menu-section" style="display:none;">
+            <h2>Menú de Hoy</h2>
+            <ul id="menu-list"></ul>
+            <button id="logout-btn" onclick="logout()">Cerrar sesión</button>
+        </div>
+        <div id="admin-users" style="display:none;"></div>
+        <div id="profile-section"></div>
+        <div id="carrito-section" style="display:none;"></div>
+        <div id="chat-section" style="display:none;"></div>
+        <script src="app.js">
+        
+        </script>
+    </main>
+    <footer>
+        © 2024 Restaurante. Todos los derechos reservados.
+    </footer>
+</body>
+</html>
